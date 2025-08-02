@@ -1,0 +1,355 @@
+/* This is for about us  */
+.about-section {
+  background: #f8f9fa;
+  overflow: hidden;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #002b5b;
+}
+
+/* Animation keyframes */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Animated on load */
+.animate-left {
+  animation: fadeInLeft 1s ease-out;
+}
+
+.animate-right {
+  animation: fadeInRight 1s ease-out;
+}
+
+/* This is for product */
+.product-card {
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-wrapper img {
+  transition: transform 0.3s ease-in-out;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card-body .btn {
+  min-width: 100px;
+}
+
+/* This is for services */
+.services-section {
+  background-color: #f8f9fa;
+}
+
+.service-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Optional: staggered fade-in */
+.fade-in {
+  animation-delay: 0.1s;
+}
+
+.service-description {
+  padding: 0px 100px;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .service-description {
+    padding: 0px 40px; /* Reduced padding on tablets */
+  }
+}
+
+@media (max-width: 576px) {
+  .service-description {
+    padding: 0px 20px; /* Even smaller padding on phones */
+  }
+}
+
+/* This is for testinonials */
+.testimonial-section {
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  color: white;
+  padding: 80px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.testimonial img {
+  border: 5px solid #f1faee;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  max-width: 700px;
+  margin: auto;
+}
+
+@media (max-width: 576px) {
+  .testimonial-section {
+    padding: 40px 20px;
+  }
+
+  blockquote {
+    font-size: 1rem;
+  }
+}
+
+/* This is for faq */
+.faq-section {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+  padding: 80px 20px;
+  color: white;
+  min-height: 100vh;
+}
+
+.faq-accordion .accordion-item {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.faq-accordion .accordion-header button {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #000000;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.faq-accordion .accordion-header button:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.faq-accordion .accordion-body {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #000000;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .faq-section {
+    padding: 60px 15px;
+  }
+}
+
+/* This is for news letter */
+
+.newsletter-section {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  padding: 80px 20px;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.newsletter-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.newsletter-input {
+  border-radius: 50px 0 0 50px !important;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  border: none;
+  box-shadow: none !important;
+}
+
+.newsletter-input:focus {
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.8) !important;
+  outline: none;
+  border: none;
+}
+
+.btn-newsletter {
+  border-radius: 0 50px 50px 0;
+  background-color: #ff6363;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-newsletter:hover {
+  background-color: #ff3b3b;
+  color: white;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-input {
+    border-radius: 50px !important;
+    margin-bottom: 15px;
+  }
+
+  .btn-newsletter {
+    border-radius: 50px !important;
+    width: 100%;
+  }
+}
+
+/* This is for contact us */
+.contact-section {
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  padding: 80px 20px;
+  color: white;
+  animation: fadeInUp 1s ease forwards;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.contact-form {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  padding: 12px 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.8);
+  outline: none;
+}
+
+.btn-contact {
+  background-color: #ff7675;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-contact:hover {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .contact-form {
+    padding: 25px;
+  }
+}
+
+
+/* This is for  */

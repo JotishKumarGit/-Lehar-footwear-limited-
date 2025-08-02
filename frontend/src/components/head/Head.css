@@ -1,0 +1,214 @@
+/* This is for topbar css */
+
+.topbar-wrapper {
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.topbar-slide {
+  display: inline-block;
+  animation: slide-left 20s linear infinite;
+  white-space: nowrap;
+}
+.topbar-wrapper:hover .topbar-slide {
+  animation-play-state: paused;
+}
+.topbar-wrapper:hover {
+  cursor: pointer;
+}
+@keyframes slide-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* This is navbar */
+/* Base collapse style */
+.navbar-collapse {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+/* Mobile drawer style */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background: #fff;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px 20px;
+    transition: left 0.3s ease-in-out;
+    z-index: 1000;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar-collapse.show.custom-drawer {
+    left: 0;
+  }
+
+  .navbar-collapse .nav-link {
+    width: 100%;
+    text-align: left;
+    padding: 12px 0;
+  }
+}
+
+/* Hamburger styling */
+.navbar-toggler {
+  border: none;
+  background: none;
+}
+
+.navbar-toggler:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+
+
+
+/* This is for footer */
+
+
+.footer-section {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
+  padding: 60px 0 30px;
+}
+
+.footer-brand {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.footer-contact li,
+.footer-contact li a {
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-social a {
+  color: white;
+  font-size: 1.4rem;
+  margin-right: 15px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #00e6e6;
+  transform: scale(1.2);
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 40px 0 20px;
+    text-align: center;
+  }
+
+  .footer-brand {
+    font-size: 1.4rem;
+  }
+
+  .footer-title {
+    font-size: 1.1rem;
+  }
+
+  .footer-contact li,
+  .footer-contact li a {
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+
+  .footer-contact svg {
+    margin-right: 8px;
+  }
+
+  .footer-links a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+
+  .footer-social {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .footer-social a {
+    margin: 10px;
+  }
+
+  .footer-copy {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-section {
+    padding: 30px 15px;
+  }
+
+  .footer-contact li,
+  .footer-links li {
+    font-size: 0.85rem;
+  }
+
+  .footer-copy {
+    padding: 0 10px;
+    word-break: break-word;
+  }
+
+  .footer-social a {
+    font-size: 1.2rem;
+  }
+}
